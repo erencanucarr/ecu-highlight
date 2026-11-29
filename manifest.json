@@ -1,0 +1,10 @@
+{
+  "id": "ecu-highlight",
+  "name": "ecu-highlight",
+  "version": "0.1.0",
+  "minAppVersion": "1.7.2",
+  "description": "Highlight in several colors, each with a meaning. Floating color menu, a panel listing every highlight, and a summary note.",
+  "author": "Eren Can Ucar",
+  "isDesktopOnly": false,
+  "authorUrl": "https://github.com/erencanucarr"
+}
